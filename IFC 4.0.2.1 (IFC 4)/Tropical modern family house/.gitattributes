@@ -1,0 +1,2 @@
+# A small text file, kept in plain Git instead of Git LFS
+*.ifc !filter !diff !merge text eol=lf
